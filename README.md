@@ -12,6 +12,7 @@ The solution follows **industry-style data engineering practices**, including di
 ---
 
 ## 🏗️ System Architecture
+```
 CSV Data
 ↓
 Python ETL (Pandas)
@@ -29,6 +30,7 @@ Snowflake Data Warehouse
 Analytics SQL (CTEs, Window Functions)
 ↓
 Streamlit Dashboard
+```
 
 ---
 
@@ -47,6 +49,7 @@ Streamlit Dashboard
 ---
 
 ## 📁 Project Structure
+```
 Wipro_Group11/
 │
 ├── data/
@@ -73,6 +76,7 @@ Wipro_Group11/
 ├── .env # Not committed
 ├── requirements.txt
 └── README.md
+```
 
 ---
 
