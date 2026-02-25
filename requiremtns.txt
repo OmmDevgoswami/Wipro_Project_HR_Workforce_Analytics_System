@@ -1,0 +1,6 @@
+pandas
+pyspark
+streamlit
+sqlalchemy
+snowflake-connector-python
+python-dotenv
